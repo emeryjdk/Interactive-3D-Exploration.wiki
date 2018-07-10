@@ -5,7 +5,7 @@ JD Emery
 
 ##  Project Description
 
-The purpose of this project is to formulate interactive 3D representations of difficult-to-visualize materials science objects such as crystals, polymers dislocations, and ternary phase diagrams. We intend for these models to access but rich in instructional efficacy, providing students with interactive views that can assist with 3D visualization and higher-order spatial reasoning. With the perspective of the user, we want a very limited set of controls to avoid confusing nascent materials scientists and engineers and to improve accessibility for the busy student.
+The purpose of this project is to formulate interactive 3D representations of difficult-to-visualize materials science objects such as crystals, polymers, dislocations, and ternary phase diagrams. We intend for these models to access but rich in instructional efficacy, providing students with interactive views that can assist with 3D visualization and higher-order spatial reasoning. With the perspective of the user, we want a very limited set of controls to avoid confusing nascent materials scientists and engineers and to improve accessibility for the busy student.
 
 1.  In the first phase, we will target simple crystal structures discussed in MAT\_SCI 201 and 301, and provide rotatable structures with various views (hard-sphere packing, sparse views, cut-widget-controlled transparency and atomic size). We will use previously constructed Asymptote
 
@@ -27,8 +27,6 @@ First, Anaconda download (bundles Jupyter and most relavent libraries:)
 We'll install full Anaconda distribution for the local user. This requires about 3 GB of disk space. Miniconda should work --- I haven't tried.
 
 #### Windows
-
-
 
 1.  Follow the directions [here](https://conda.io/docs/user-guide/install/windows.html).
 

@@ -124,7 +124,7 @@ I haven't explored these:
 
 -   I'm a bit nervous about constructing a bunch of stuff in Jupyter but not being able to utilize it in *Canvas*\...
 
-### Pandoc LaTeX $\rightarrow$ Markdown Convert
+### Pandoc LaTeX &rarr; Markdown Convert
 
 -   Can I quickly move content from LaTeX to Markdown in a Jupyter notebook?
 

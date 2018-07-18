@@ -1,7 +1,7 @@
 # Integrated 3D Graphics for Materials Science
 
 JD Emery
-2018-07-10
+2018-07-10, 2018-07-18
 
 ##  Project Description
 

@@ -24,7 +24,7 @@ First, Anaconda download (bundles Jupyter and most relavent libraries:)
 
 ### Anaconda
 
-We'll install full Anaconda distribution for the local user. This requires about 3 GB of disk space. Miniconda should work --- I haven't tried.
+We'll install full Anaconda distribution for the local user. This requires about 3 GB of disk space.
 
 #### Windows
 
@@ -42,11 +42,11 @@ We'll install full Anaconda distribution for the local user. This requires about
 1.  Follow the directions
     [here](https://conda.io/docs/user-guide/install/macos.html).
 
-2.  Open the **Terminal** and type `conda list` to get a list of installed packages.
+2.  Open **Terminal** from applications and type `conda list` to get a list of installed packages.
 
-3.  To access to bundled Jupyter notebook, you can either use the Anaconda Prompt, or add Python and Conda to your path. [This link](https://youtu.be/dgjEUcccRwM) shows us how to do that.
+3.  To access the bundled Jupyter notebook you **must** add Python to your path.
 
-4.  Type `jupyter notebook` into the prompt. Jupyter should start up in your preferred browser and access your C:\
+4.  Type `jupyter notebook` into the **Terminal**. Jupyter should start up in your preferred browser and access your C:\
     directory.
 
 ### ipyvolume

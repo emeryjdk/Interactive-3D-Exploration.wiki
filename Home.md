@@ -42,7 +42,7 @@ We'll install full Anaconda distribution for the local user. This requires about
 1.  Follow the directions
     [here](https://conda.io/docs/user-guide/install/macos.html).
 
-2.  Open the Anaconda Prompt and type `conda list` to get a list of installed packages.
+2.  Open the **Terminal** and type `conda list` to get a list of installed packages.
 
 3.  To access to bundled Jupyter notebook, you can either use the Anaconda Prompt, or add Python and Conda to your path. [This link](https://youtu.be/dgjEUcccRwM) shows us how to do that.
 

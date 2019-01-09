@@ -15,10 +15,10 @@ The purpose of this project is to formulate interactive 3D representations of di
 
 4.  In phase four: Can we acquire data to further improve the software? How do I know how long, and in what manner, students are interacting with these objects?
     
-## `ipyvolume` install via `Jupyter`/`Conda`
+## `ipyvolume` install via `Jupyter`/`Conda`. 
 
 
-We will utilize Jupyter to create sharable notebooks with ipyvolume libraries installed and Jupyter extensions activated. We will host files on GitHub.
+We will utilize Jupyter to create shareable notebooks with ipyvolume libraries installed and Jupyter extensions activated. We will host files on GitHub.
 
 First, Anaconda download (bundles Jupyter and most relevant libraries:)
 
@@ -28,11 +28,11 @@ We will install full Anaconda distribution for the local user. This requires abo
 
 #### Windows
 
-1.  Follow the directions [here](https://conda.io/docs/user-guide/install/windows.html).
+1.  Follow the directions [here](https://www.anaconda.com/download/) to install Anaconda. I'm using Python 3.7 with through the Anaconda 2018.12 installer. On 2019-01-09 a reinstall was necessary as I got a new solid state hard-drive (very nice). I have not attempted this personally on Mac --- it was validated in 2019-07.
 
 2.  Open the Anaconda Prompt and type `conda list` to get a list of installed packages.
 
-3.  To access the bundled Jupyter notebook, you can either use the Anaconda Prompt, or add Python and Conda to your path. [This link](https://youtu.be/dgjEUcccRwM) shows us how to do that.
+3.  To access the bundled Jupyter notebook, you can either use the Anaconda Prompt, or add Python and Conda to your path. [This link](https://youtu.be/dgjEUcccRwM) shows us how to do that. (what does this mean?)
 
 4.  Type `jupyter notebook` into the prompt. Jupyter should start up in  your preferred browser and access your C:\
     directory.
@@ -53,15 +53,11 @@ We will install full Anaconda distribution for the local user. This requires abo
 
 #### Windows/MacOS
 
-1.  `$ pip install ipywidgets =6.0.0b5`
+1.  `$ conda install -c conda-forge ipyvolume`
 
-2.  `$ conda install -c conda-forge ipyvolume`
+2.  Check to make sure the jupyter extensions are enabled.  `jupyter nbextension list`. You should see that the ipyvolume extension is enabled, as well as jupyter-webrtc, jypter-datawidgets, jupter-threejs, and jypter-js-widgets.
 
-3.  `$ jupyter nbextension enable –py –user ipyvolume` (I think this is necessary with Conda install)
-
-4.  `$ jupyter nbextension enable –py –user widgetsnbextension` (I think this is necessary with Conda install)
-
-There may be a number of issues with this install --- I had to update a number of different libraries to get this to work. To check, you can open a Jupyter Notebook and attempt an example from [IPyvolume](http://ipyvolume.readthedocs.io/en/latest/index.html)
+Now you can open a Jupyter Notebook and attempt an example from [IPyvolume](http://ipyvolume.readthedocs.io/en/latest/index.html)
 
 ## Challenges
 

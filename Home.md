@@ -20,6 +20,8 @@ The purpose of this project is to formulate interactive 3D representations of di
 
 We will utilize Jupyter to create shareable notebooks with ipyvolume libraries installed and Jupyter extensions activated. We will host files on GitHub.
 
+Note --- Jupyter will not render 3D graphics on Microsoft Edge! I'm not yet sure where the incompatibility lies, but the cell will execute successful without any rendered graphic.
+
 First, Anaconda download (bundles Jupyter and most relevant libraries:)
 
 ### Anaconda

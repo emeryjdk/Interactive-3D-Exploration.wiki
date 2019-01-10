@@ -34,7 +34,7 @@ We will install full Anaconda distribution for the local user. This requires abo
 
 2.  To access the bundled Jupyter notebook, you can either use the Anaconda Prompt, or add Python and Conda to your path. [This link](https://youtu.be/dgjEUcccRwM) shows us how to do that. (what does this mean?)
 
-3.  Type `jupyter notebook` into the Anaconda Prompt. Jupyter should start up in your preferred browser and access your C:\
+3.  Type `jupyter notebook` into the Anaconda Prompt. Jupyter should start up in your preferred browser and access your C:\\ <!-- The back slash is the "escape character". You need to use it twice!-->
     directory.
 <!---1. Open the Anaconda Prompt and type `conda list` to get a list of installed packages. If "notebook" is installed check if the version is past 5.3 if it is you are done. "Notebook" and "Jupyter notebook" is the same thing.
 2. Open Anaconda Navigator, go to environments and search for "notebook" or "Jupyter notebook".
@@ -68,7 +68,7 @@ Now you can open a Jupyter Notebook and attempt an example from [IPyvolume](http
 
 ## Challenges
 
--   We will not know this until we get going, but is [`ipyvolume`](https://github.com/maartenbreddels/ipyvolume) the correct choice? It is still pre-release and is probably limited (v0.4.0). It does seem active (discussion as of 2018-07-10), but development on the main branch on GitHub seems slow.
+-   We will not know this until we get going, but is [`ipyvolume`](https://github.com/maartenbreddels/ipyvolume) the correct choice? It is still pre-release and is probably limited (v0.5.1). It does seem active (lots of discussion as of 2019-01-10), but development of new capabilities on the main branch on GitHub seems slow.
 
 -   We must ensure embed-ability in HTML on *Canvas*. We should check HTML outputs early to make sure they can be ported.
     

@@ -11,7 +11,7 @@ The purpose of this project is to formulate interactive 3D representations of di
 
 2.  In the second phase, we want to expand these models to more complex shapes (e.g, beyond primitives) and enable slicing/cutting of volumes. Also allow for data import and presentation of complex 3D datasets (e.g., tessellated surfaces to render ternary phase diagrams).
 
-3.  In the third phase, we want to make this accessible to other individuals. This will be executed through clear documentation during the project, while also keeping in  mind the ultimate intent of the this project --- to have other instructors use this software (with minimal assistance) to teach in  their own classes. This means the creation of Jupyter templates for (as-)easy(-as-possible) use.
+3.  In the third phase, we want to make this accessible to other individuals. This will be executed through clear documentation during the project, while also keeping in  mind the ultimate intent of this project --- to have other instructors use this software (with minimal assistance) to teach in  their own classes. This means the creation of Jupyter templates for (as-)easy(-as-possible) use.
 
 4.  In phase four: Can we acquire data to further improve the software? How do I know how long, and in what manner, students are interacting with these objects?
     
@@ -20,7 +20,7 @@ The purpose of this project is to formulate interactive 3D representations of di
 
 We will utilize Jupyter to create shareable notebooks with ipyvolume libraries installed and Jupyter extensions activated. We will host files on GitHub.
 
-Note --- Jupyter will not render 3D graphics on Microsoft Edge as of 2019-01-09! I'm not yet sure where the incompatibility lies, but the cell will execute successful without any rendered graphic.
+Note --- Jupyter will not render 3D graphics on Microsoft Edge as of 2019-01-09! I'm not yet sure where the incompatibility lies, but the cell will execute successfully without any rendered graphic.
 
 First, Anaconda download (bundles Jupyter and most relevant libraries:)
 
@@ -34,9 +34,16 @@ We will install full Anaconda distribution for the local user. This requires abo
 
 2.  To access the bundled Jupyter notebook, you can either use the Anaconda Prompt, or add Python and Conda to your path. [This link](https://youtu.be/dgjEUcccRwM) shows us how to do that. (what does this mean?)
 
-3.  Type `jupyter notebook` into the prompt. Jupyter should start up in  your preferred browser and access your C:\
+3.  Type `jupyter notebook` into the Anaconda Prompt. Jupyter should start up in your preferred browser and access your C:\
     directory.
-
+<!---1. Open the Anaconda Prompt and type `conda list` to get a list of installed packages. If "notebook" is installed check if the version is past 5.3 if it is you are done. "Notebook" and "Jupyter notebook" is the same thing.
+2. Open Anaconda Navigator, go to environments and search for "notebook" or "Jupyter notebook".
+    change the search to Not installed.
+(add the picture)
+3. Click the box to install
+(picture)
+then click apply
+4. open Jupyter notebook by typing `jupyter notebook` into the Anaconda Prompt. -->
 #### MacOS
 
 1.  Follow the directions

@@ -26,17 +26,15 @@ First, Anaconda download (bundles Jupyter and most relevant libraries:)
 
 ### Anaconda
 
-We will install full Anaconda distribution for the local user. This requires about 3 GB of disk space.
+We will install full Anaconda distribution for the local user. This requires about 3 GB of disk space. Follow the directions [here](https://www.anaconda.com/download/) to install Anaconda. I'm using Python 3.7 with through the Anaconda 2018.12 installer. On 2019-01-09 a reinstall was necessary as I got a new solid state hard-drive (very nice). I have not attempted this personally on Mac --- it was validated in 2019-07.
 
 #### Windows
 
-1.  Follow the directions [here](https://www.anaconda.com/download/) to install Anaconda. I'm using Python 3.7 with through the Anaconda 2018.12 installer. On 2019-01-09 a reinstall was necessary as I got a new solid state hard-drive (very nice). I have not attempted this personally on Mac --- it was validated in 2019-07.
+1.  Open the Anaconda Prompt and type `conda list` to get a list of installed packages.
 
-2.  Open the Anaconda Prompt and type `conda list` to get a list of installed packages.
+2.  To access the bundled Jupyter notebook, you can either use the Anaconda Prompt, or add Python and Conda to your path. [This link](https://youtu.be/dgjEUcccRwM) shows us how to do that. (what does this mean?)
 
-3.  To access the bundled Jupyter notebook, you can either use the Anaconda Prompt, or add Python and Conda to your path. [This link](https://youtu.be/dgjEUcccRwM) shows us how to do that. (what does this mean?)
-
-4.  Type `jupyter notebook` into the prompt. Jupyter should start up in  your preferred browser and access your C:\
+3.  Type `jupyter notebook` into the prompt. Jupyter should start up in  your preferred browser and access your C:\
     directory.
 
 #### MacOS

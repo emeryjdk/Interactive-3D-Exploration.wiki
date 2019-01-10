@@ -40,9 +40,9 @@ We will install full Anaconda distribution for the local user. This requires abo
 2. Open Anaconda Navigator, go to environments and search for "notebook" or "Jupyter notebook".
     change the search to Not installed.
 (add the picture)
-3. Click the box to install
-(picture)
-then click apply
+3. Click the black box next to "notebook" to install
+
+    Click "Apply" in the bottom right to install.
 4. open Jupyter notebook by typing `jupyter notebook` into the Anaconda Prompt. -->
 #### MacOS
 

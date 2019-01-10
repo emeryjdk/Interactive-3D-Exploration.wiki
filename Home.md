@@ -49,7 +49,7 @@ We will install full Anaconda distribution for the local user. This requires abo
 3.  To access the bundled Jupyter notebook you **must** add Python to your path.
 
 4.  Type `jupyter notebook` into **Terminal**. Jupyter should start up in your preferred browser and access your C:\
-    directory.---!>
+    directory.-->
 
 ### ipyvolume
 

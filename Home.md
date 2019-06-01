@@ -34,12 +34,12 @@ We will install full Anaconda distribution for the local user. This requires abo
 
 2.  To access the bundled Jupyter notebook, you can either use the Anaconda Prompt, or add Python and Conda to your path. [This link](https://youtu.be/dgjEUcccRwM) shows us how to do that. (what does this mean?)
 
-3.  Type `jupyter notebook` into the Anaconda Prompt. Jupyter should start up in your preferred browser and access your C:\\ <!-- The back slash is the "escape character". You need to use it twice!-->
+3.  Type `jupyter notebook` into the Anaconda Prompt. Jupyter should start up in your preferred browser and access your C:\\ <!-- The backslash is the "escape character". You need to use it twice!-->
     directory.
-<!---1. Open the Anaconda Prompt and type `conda list` to get a list of installed packages. If "notebook" is installed check if the version is past 5.3 if it is you are done. "Notebook" and "Jupyter notebook" is the same thing.
+<!---1. Open the Anaconda Prompt and type `conda list` to get a list of installed packages. If "notebook" is installed check if the version is past 5.3 if it is you are done. "Notebook" and "Jupyter notebook" are the same things.
 2. Open Anaconda Navigator, go to environments and search for "notebook" or "Jupyter notebook".
     change the search to Not installed.
-3. Click the black box next to "notebook" to install
+3. Click the black box next to "notebook" to select for installation
     Click "Apply" in the bottom right to install.
 4. open Jupyter notebook by typing `jupyter notebook` into the Anaconda Prompt. -->
 #### MacOS
